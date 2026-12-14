@@ -269,3 +269,5 @@ footer {
   .sidebar-nav { display: none; }
   main { padding: 40px 24px 80px 24px; }
 }
+
+.sidebar { max-height: 100vh; overflow-y: auto; }
